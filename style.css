@@ -1,0 +1,33 @@
+:root{
+    font-family: fantasy;
+}
+.logo{
+    background-image: url(assets\items-bg.png);
+}
+
+.intro{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.weapons{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+}
+.armor{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+}
+.sell{
+    display: flex;
+    justify-content: center;
+}
+
+footer{
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f1f1f1;
+}
